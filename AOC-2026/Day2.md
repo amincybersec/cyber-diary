@@ -1,5 +1,3 @@
-# Advent of Cyber 2026
-
 ## Day 2:  Password Security:
 ### Learnings:
 I have learned a lot about passwords in the password security room of the advent of cyber 2026 on tryhackme, following are the concepts given:
